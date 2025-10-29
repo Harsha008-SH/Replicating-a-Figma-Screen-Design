@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KMV Asset Creation Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Topbar which appears when mouse moves to top -->
+ <header id="topbar" class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-title">Asset Creation For Intern</div>
+    <div class="topbar-actions">
+      <button class="btn">Log in</button>
+      <button class="btn secondary">Continue with Google</button>
+    </div>
+  </div>
+</header>
+
+<!-- Breadcrumb Section -->
+<nav class="breadcrumb">
+  <span class="back-arrow">&#8592;</span>
+  <a href="#" class="breadcrumb-link">Assets</a>
+  <span class="breadcrumb-separator">&#8250;</span>
+  <span class="breadcrumb-current">Creation</span>
+</nav>
+
+
+  <!-- Sidebar with permanent logo -->
+  <aside class="sidebar">
+    <div class="sidebar-top">
+      <img src="assets/logo.jpeg" alt="KMV Logo" class="sidebar-logo" />
+      <div class="sidebar-brand"></div>
+    </div>
+
+    <nav class="side-icons">
+      <button class="icon-btn">🔍</button>
+      <button class="icon-btn active">📄</button>
+      <button class="icon-btn">⚙️</button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="avatar">AD</div>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <div class="page-wrap">
+      <h1 class="page-id">A250000001404</h1>
+
+      <section class="card form-card">
+        <div class="form-row">
+          <div class="form-col">
+            <label>Project <span class="muted">Code: Project Code</span></label>
+            <select><option>Select Project</option><option>1132 - CPWD - 400 - Vizag</option></select>
+          </div>
+
+          <div class="form-col">
+            <label>Business Partner <span class="muted">Code: BP Code</span></label>
+            <select><option>Select Business Partner Description</option></select>
+          </div>
+
+          <div class="form-col">
+            <label>Supplier Invoice Number</label>
+            <select><option>Select Supplier Invoice No.</option></select>
+          </div>
+
+          <div class="form-col small">
+            <label>Invoice Date</label>
+            <input type="text" placeholder="Invoice Date" disabled />
+          </div>
+        </div>
+
+        <h3 class="section-title">Order &amp; Receipt Details</h3>
+        <div class="form-row compact">
+          <div class="form-col small">
+            <label>Order Against</label>
+            <select><option>Select Order Against</option></select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Table 1 -->
+      <section class="card table-card">
+        <!-- ✅ Added scrollable wrapper -->
+        <div class="table-container">
+          <table class="bordered-table data-table">
+            <thead>
+              <tr class="head-row">
+                <th style="width:40px"></th>
+                <th>Order</th>
+                <th>Receipt No. - Line</th>
+                <th>Item</th>
+                <th>Item Description</th>
+                <th>UOM</th>
+                <th>Receipt Quantity</th>
+                <th>Receipt Amount</th>
+                <th>Asset Generation</th>
+              </tr>
+              <tr class="filter-row">
+                <th></th>
+                <th><input placeholder="= Order" /></th>
+                <th><input placeholder="= Receipt No. - Line" /></th>
+                <th><input placeholder="= Item" /></th>
+                <th><input placeholder="= Item Description" /></th>
+                <th><input placeholder="= UOM" /></th>
+                <th><input placeholder="= Receipt Quantity" /></th>
+                <th><input placeholder="= Receipt Amount" /></th>
+                <th><input placeholder="= Asset Generation" /></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><input type="radio" name="sel" /></td>
+                <td>PO2206162</td>
+                <td>REP189726-1</td>
+                <td>ACS5007001501002</td>
+                <td>AV Eqpt - Bluetooth Speaker</td>
+                <td>Nos</td>
+                <td class="c">1</td>
+                <td class="r">15,115.00</td>
+                <td>Single</td>
+              </tr>
+              <tr>
+                <td><input type="radio" name="sel" /></td>
+                <td>PO2206162</td>
+                <td>REP973751-1</td>
+                <td>AFF5047101512016</td>
+                <td>Furniture - Wooden Cupboard</td>
+                <td>Nos</td>
+                <td class="c">3</td>
+                <td class="r">45,345.00</td>
+                <td>Single / Multiple ▾</td>
+              </tr>
+              <tr>
+                <td><input type="radio" name="sel" /></td>
+                <td>PO2503786</td>
+                <td>REP973793-1</td>
+                <td>ALE5057111516007</td>
+                <td>Bitumen Penetrometer Manual</td>
+                <td>Nos</td>
+                <td class="c">2</td>
+                <td class="r">30,230.00</td>
+                <td>Single / Multiple ▾</td>
+              </tr>
+              <tr>
+                <td><input type="radio" name="sel" /></td>
+                <td>PO2504893</td>
+                <td>REP965721-1</td>
+                <td>AMV5197281607001</td>
+                <td>Non Electric Ambulance 4 Tyre</td>
+                <td>Nos</td>
+                <td class="c">10</td>
+                <td class="r">1,51,150.00</td>
+                <td>Single / Multiple ▾</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Table 2 -->
+      <section class="card table-card">
+        <h3 class="section-title">Order &amp; Receipt Details</h3>
+        <!-- ✅ Added scrollable wrapper -->
+        <div class="table-container">
+          <table class="bordered-table data-table condensed">
+            <thead>
+              <tr class="head-row">
+                <th style="width:40px"></th>
+                <th>Approval Status</th>
+                <th>Asset Number</th>
+                <th>Extension</th>
+                <th>Asset Status</th>
+                <th>Asset Short Description</th>
+                <th>Sr. No. / Reg. / Chassis No.</th>
+                <th>Asset Detailed Description</th>
+                <th>Quantity</th>
+              </tr>
+              <tr class="filter-row">
+                <th></th>
+                <th><input placeholder="= Status" /></th>
+                <th><input placeholder="= Asset Number" /></th>
+                <th><input placeholder="= Extension" /></th>
+                <th><input placeholder="= Asset Status" /></th>
+                <th><input placeholder="= Asset Short Description" /></th>
+                <th><input placeholder="= Sr. No. / Reg. / Chassis No." /></th>
+                <th><input placeholder="= Asset Detailed Description" /></th>
+                <th><input placeholder="= Quantity" /></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><input type="radio" name="sel2" /></td>
+                <td>Yes / No ▾</td>
+                <td>CS5007001501002</td>
+                <td>-</td>
+                <td>NA</td>
+                <td>Redmi PRO 5G - Sr No 20250001</td>
+                <td>-</td>
+                <td>Redmi PRO 5G - Sr No 20250001</td>
+                <td class="c">1</td>
+              </tr>
+              <tr>
+                <td><input type="radio" name="sel2" /></td>
+                <td>Yes / No ▾</td>
+                <td>FF5047101512016</td>
+                <td>-</td>
+                <td>NA</td>
+                <td>Furniture - Wooden Cupboard</td>
+                <td>-</td>
+                <td>Furniture - Wooden Cupboard</td>
+                <td class="c">3</td>
+              </tr>
+              <tr>
+                <td><input type="radio" name="sel2" /></td>
+                <td>Yes / No ▾</td>
+                <td>LE5057111516007</td>
+                <td>-</td>
+                <td>NA</td>
+                <td>Bitumen Penetrometer Manual</td>
+                <td>-</td>
+                <td>Bitumen Penetrometer Manual</td>
+                <td class="c">2</td>
+              </tr>
+              <tr>
+                <td><input type="radio" name="sel2" /></td>
+                <td>Yes / No ▾</td>
+                <td>MV5197281607001</td>
+                <td>-</td>
+                <td>NA</td>
+                <td>Non Electric Ambulance 4 Tyre</td>
+                <td>-</td>
+                <td>Non Electric Ambulance 4 Tyre</td>
+                <td class="c">10</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+  document.querySelector('.back-arrow').addEventListener('click', () => {
+    window.history.back();
+  });
+</script>
+
+</body>
+</html>

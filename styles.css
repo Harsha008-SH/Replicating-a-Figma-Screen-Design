@@ -1,0 +1,226 @@
+/* Global */
+:root{
+  --bg:#f4f5f6;
+  --card:#fff;
+  --muted:#9aa0a6;
+  --border:#cfcfcf;
+  --accent:#0d6efd;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#222;min-height:100vh}
+
+/* Topbar (hidden by default) */
+/* 🔹 Topbar container */
+.topbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 56px;
+  background: #222;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  transform: translateY(-100%);
+  transition: transform 0.25s ease, opacity 0.25s ease;
+  opacity: 0;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+}
+
+.topbar.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* 🔹 Inner layout (centered title) */
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centers title horizontally */
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative; /* for absolute positioning of logo/actions */
+  gap: 18px;
+}
+
+/* 🔹 Logo on the left */
+.topbar-logo {
+  position: absolute;
+  left: 0;
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  border-radius: 4px;
+  background: #fff;
+  padding: 4px;
+}
+
+/* 🔹 Title in the center */
+.topbar-title {
+  font-weight: 600;
+  font-size: 18px;
+  text-align: center;
+  flex: 1;
+}
+
+/* 🔹 Actions (buttons) on the right */
+.topbar-actions {
+  position: absolute;
+  right: 0;
+  display: flex;
+  gap: 8px;
+}
+
+.topbar-actions .btn {
+  margin-left: 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+.topbar-actions .btn.secondary {
+  background: #fff;
+  color: #222;
+  border: 0;
+}
+
+/* ===================== */
+/* Breadcrumb Styling    */
+/* ===================== */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #555;
+  background-color: #fff;
+  padding: 12px 24px;
+  margin-top: 56px; /* below fixed topbar */
+  border-bottom: 1px solid #eee;
+}
+
+.breadcrumb .back-arrow {
+  font-size: 20px;
+  cursor: pointer;
+  color: #333;
+  transition: color 0.2s ease;
+}
+
+.breadcrumb .back-arrow:hover {
+  color: #000;
+}
+
+.breadcrumb-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.breadcrumb-link:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-separator {
+  color: #888;
+}
+
+.breadcrumb-current {
+  font-weight: 600;
+  color: #000;
+}
+
+
+/* Sidebar */
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:92px;background:#fff;border-right:1px solid var(--border);display:flex;flex-direction:column;align-items:center;padding:18px 8px;z-index:40}
+.sidebar-logo{width:52px;height:52px;object-fit:cover;border-radius:6px;border:1px solid #eee}
+.sidebar-brand{font-size:11px;color:#333;margin-top:6px}
+.side-icons{margin-top:22px;display:flex;flex-direction:column;gap:14px}
+.icon-btn{width:52px;height:52px;border-radius:10px;border:1px solid var(--border);background:#fff;cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center}
+.icon-btn.active{background:#111;color:#fff;border-color:transparent;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+
+/* Main content area */
+.main-content{margin-left:92px;padding:110px 40px 40px 40px}
+.page-wrap{max-width:1200px;margin:0 auto}
+.page-id{font-size:20px;margin:0 0 18px 0}
+
+/* Card */
+.card{background:var(--card);border-radius:8px;padding:18px;border:1px solid #e6e6e6;margin-bottom:24px}
+.form-row{display:flex;gap:18px;flex-wrap:wrap}
+.form-col{flex:1;min-width:220px;display:flex;flex-direction:column}
+.form-col.small{max-width:220px}
+.form-col label{font-weight:600;margin-bottom:8px}
+.muted{color:var(--accent);font-weight:600;margin-left:8px;font-size:12px}
+select, input[type="text"]{padding:10px;border:1px solid var(--border);border-radius:6px;background:#fafafa}
+.section-title{margin-top:14px;margin-bottom:12px;font-weight:700}
+
+/* Table card */
+.table-wrap{overflow:auto}
+.table-wrap.bordered{border:2px solid #111;border-radius:6px;padding:6px;background:#fff}
+.data-table{width:100%;border-collapse:collapse;min-width:980px}
+.data-table thead th{padding:12px 14px;border-bottom:1px solid #e6e6e6;text-align:left;background:#fafafa;font-weight:700;font-size:13px}
+.data-table .filter-row input{width:100%;padding:8px;border-radius:4px;border:1px solid #eee;background:#fafafa;font-size:12px}
+.data-table tbody td{padding:14px 14px;border-bottom:1px solid #eaeaea;font-size:14px;color:#222;vertical-align:middle}
+.data-table tbody tr:hover{background:linear-gradient(90deg, rgba(13,110,253,0.02), rgba(0,0,0,0.00))}
+
+/* condensed table tweaks */
+.data-table.condensed tbody td{padding:12px 10px}
+
+/* small helpers */
+.c{text-align:center}
+.r{text-align:right}
+
+/* footer avatar */
+.sidebar-footer{margin-top:auto;padding-bottom:12px}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(180deg,#2b8bd3,#0a5ea6);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+
+/* Responsive */
+@media (max-width: 1000px){
+  .main-content{padding:110px 18px 40px 18px}
+  .data-table{min-width:760px}
+}
+@media (max-width:600px){
+  .sidebar{display:none}
+  .main-content{margin-left:0;padding:140px 12px 20px 12px}
+  .topbar-inner{width:95%}
+}
+
+/* ------------------------------------------- */
+/* Scrollable table container */
+.table-container {
+  max-height: 250px;        /* adjust as per layout */
+  overflow-y: auto;         /* vertical scrollbar */
+  overflow-x: auto;         /* horizontal scrollbar */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+/* Optional: nicer scrollbar style */
+.table-container::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+  background-color: #aaa;
+  border-radius: 4px;
+}
+
+.table-container::-webkit-scrollbar-thumb:hover {
+  background-color: #555;
+}
+
+/* Keep table headers fixed while scrolling */
+.bordered-table thead th {
+  position: sticky;
+  top: 0;
+  background-color: #fff;
+  z-index: 2;
+}
